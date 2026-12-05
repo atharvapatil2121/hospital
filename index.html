@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sunrise Care Hospital</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="alert">Emergency? Call <strong>108</strong> any time, day or night.</div>
+
+  <header>
+    <a class="logo" href="#home">Sunrise Care</a>
+    <button id="menuBtn" aria-label="Open menu" aria-expanded="false">Menu</button>
+    <nav id="nav">
+      <a href="#departments">Departments</a>
+      <a href="#doctors">Doctors</a>
+      <a href="#appointment">Book a visit</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <h1>Care that starts with listening.</h1>
+      <p>Sunrise Care Hospital brings general medicine, children's care and diagnostics together under one roof. Open every day, 8 am to 8 pm.</p>
+      <a class="btn" href="#appointment">Book an appointment</a>
+    </section>
+
+    <section id="departments">
+      <h2>Our departments</h2>
+      <div class="grid">
+        <article><h3>General medicine</h3><p>Check-ups, fever, diabetes and blood pressure care.</p><button data-dept="General medicine">Book here</button></article>
+        <article><h3>Paediatrics</h3><p>Health care and vaccines for babies and children.</p><button data-dept="Paediatrics">Book here</button></article>
+        <article><h3>Cardiology</h3><p>Heart tests, ECG and long-term heart care.</p><button data-dept="Cardiology">Book here</button></article>
+        <article><h3>Orthopaedics</h3><p>Bones, joints, sports injuries and physiotherapy.</p><button data-dept="Orthopaedics">Book here</button></article>
+        <article><h3>Gynaecology</h3><p>Women's health and maternity care.</p><button data-dept="Gynaecology">Book here</button></article>
+        <article><h3>Diagnostics lab</h3><p>Blood tests, X-ray and ultrasound with fast reports.</p><button data-dept="Diagnostics lab">Book here</button></article>
+      </div>
+    </section>
+
+    <section id="doctors" class="tint">
+      <h2>Meet our doctors</h2>
+      <div class="grid">
+        <article><div class="avatar">AM</div><h3>Dr. Asha Mehta</h3><p>General medicine<br>12 years of experience</p></article>
+        <article><div class="avatar">RK</div><h3>Dr. Rohan Kulkarni</h3><p>Cardiology<br>15 years of experience</p></article>
+        <article><div class="avatar">SN</div><h3>Dr. Sneha Nair</h3><p>Paediatrics<br>9 years of experience</p></article>
+      </div>
+    </section>
+
+    <section id="appointment">
+      <h2>Book an appointment</h2>
+      <form id="form" novalidate>
+        <label>Full name <input id="name" type="text" placeholder="Your name"></label>
+        <label>Phone number <input id="phone" type="tel" placeholder="10-digit mobile number"></label>
+        <label>Department
+          <select id="dept">
+            <option value="">Choose a department</option>
+            <option>General medicine</option><option>Paediatrics</option><option>Cardiology</option>
+            <option>Orthopaedics</option><option>Gynaecology</option><option>Diagnostics lab</option>
+          </select>
+        </label>
+        <label>Preferred date <input id="date" type="date"></label>
+        <p id="error" role="alert"></p>
+        <button class="btn" type="submit">Confirm appointment</button>
+      </form>
+      <p id="success" role="status" hidden></p>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <p><strong>Sunrise Care Hospital</strong> (sample project)</p>
+    <p>12 Park Road, Pune | Phone: 020 0000 0000 | care@sunrise.example</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
